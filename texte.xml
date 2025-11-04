@@ -1,0 +1,20 @@
+<nfeProc>
+    <NFe>
+        <infNFe>
+            <det>
+                <prod>
+                    <cProd>001</cProd>
+                    <xProd>Parafuso</xProd>
+                    <qCom>50</qCom>
+                </prod>
+            </det>
+            <det>
+                <prod>
+                    <cProd>002</cProd>
+                    <xProd>Porca</xProd>
+                    <qCom>30</qCom>
+                </prod>
+            </det>
+        </infNFe>
+    </NFe>
+</nfeProc>
